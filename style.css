@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+    background:#f5f7fa;
+}
+
+.hero{
+    height:200vh;
+    background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+    url("images/NGO1.jpeg");
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color: white;
+}
+
+.overlay{
+    color:white;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    font-size:24px;
+    margin:20px 0;
+}
+.hero-content{
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.btn{
+    display:inline-block;
+    margin:15px 10px;
+    padding:14px 30px;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#e68900;
+}
+
+#about{
+    padding:60px;
+    text-align:center;
+}
+
+#about h2{
+    color:#eaf1f0;
+    margin-bottom:20px;
+}
+
+/* Impact Section */
+
+#impact{
+    background:#0d6efd;
+    color:white;
+    padding:70px 10%;
+    text-align:center;
+}
+
+#impact h2{
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.impact-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.impact-box{
+    width:220px;
+    background:rgba(255,255,255,0.15);
+    padding:30px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.impact-box:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,0.25);
+}
+
+.impact-box h3{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.impact-box p{
+    font-size:18px;
+}
