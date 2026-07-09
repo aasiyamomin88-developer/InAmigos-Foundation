@@ -22,4 +22,4 @@ A responsive NGO awareness website developed using **HTML** and **CSS**.
 This project was developed as part of a Web Development Internship to spread awareness about the initiatives and social impact of InAmigos Foundation.
 
 ## 👩‍💻 Developed By
-**Rizwana Momin**
+**Aasiya Momin**
